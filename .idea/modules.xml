@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/TicTacToe/TicTacToe.iml" filepath="$PROJECT_DIR$/TicTacToe/TicTacToe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/librarymanagementsystem/librarymanagementsystem.iml" filepath="$PROJECT_DIR$/librarymanagementsystem/librarymanagementsystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/mockinterview.iml" filepath="$PROJECT_DIR$/mockinterview.iml" />
+      <module fileurl="file://$PROJECT_DIR$/parkinglot/parkinglot.iml" filepath="$PROJECT_DIR$/parkinglot/parkinglot.iml" />
+    </modules>
+  </component>
+</project>
