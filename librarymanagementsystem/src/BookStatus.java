@@ -1,3 +1,3 @@
 public enum BookStatus {
-    AVAILABLE, BORROWED
+    AVAILABLE, BORROWED, RESERVED
 }
